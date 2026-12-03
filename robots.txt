@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammednjeeb611-star.github.io/abu_najib_website/sitemap.xml
